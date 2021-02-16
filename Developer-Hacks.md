@@ -1,0 +1,16 @@
+# Intro
+
+At times, it can be helpful to use POTree in a manner different than our clients, so we can hack it via Chrome DevTools console and local overrides.  Some of these may become client features once we have sufficient time to properly design and implement them.  Others will only be accessible via hacks.  This wiki serves to document various hacks developers have found useful.
+
+# Console UI Hacks
+(make sure your javascript context is set to `potree-viewer`
+* Change playback speed
+  * `animationEngine.playbackRate={rate multiplier}`
+  * Default =`1.0`
+  * Note: `2.0` is 2x real-time speed (fast-forward), `0.5` is 1/2 real-time speed (slow-motion)
+
+* Adjust POTree point budget to anything you want
+  * `Potree.pointBudget={point budget}`
+  * Default = `1000000`
+  * Note: Can use this to push the budget past the 10M point limit or to set it easily to a specific value
+
