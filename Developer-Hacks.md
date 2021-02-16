@@ -14,3 +14,8 @@ At times, it can be helpful to use POTree in a manner different than our clients
   * Default = `1000000`
   * Note: Can use this to push the budget past the 10M point limit or to set it easily to a specific value
 
+* Disable/Enable camera tracking with host vehicle
+  * `window.updateCamera={0=disable, 1=enable}`
+  * Default = `1`
+  * Note: Once re-enabled, camera will move in coordination with host vehicle, but will not recenter on host vehicle.  Press `r` with potree in focus to reset camera to center on vehicle.
+
