@@ -19,3 +19,12 @@ At times, it can be helpful to use POTree in a manner different than our clients
   * Default = `1`
   * Note: Once re-enabled, camera will move in coordination with host vehicle, but will not recenter on host vehicle.  Press `r` with potree in focus to reset camera to center on vehicle.
 
+# Chrome DevTools Local Override
+Chrome DevTools allow you to make changes to sources, stash them locally, and then run them instead of the version sourced from the server.  This is a convenient way to make a minor tweak to code locally without running your own server.
+
+* Load additional GT lanes files
+  * Add `loadLanesHelper('<UI Name>', '<Flatbuffer name>.fb', <Color code=-1,1,2,3>);` per file to the `loadLanesCallback(...)` function
+  * Example: `loadLanesHelper('Lanes-Original', 'original-lanes.fb', 1);  // <= LOCAL OVERRIDE: HACK ME`
+
+
+
