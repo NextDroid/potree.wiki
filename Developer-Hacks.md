@@ -19,6 +19,12 @@ At times, it can be helpful to use POTree in a manner different than our clients
   * Default = `1`
   * Note: Once re-enabled, camera will move in coordination with host vehicle, but will not recenter on host vehicle.  Press `r` with potree in focus to reset camera to center on vehicle.
 
+* Load additional lanes
+  * `window.loadAdditionalLanes(bucket, dataset, version, filename)`
+  * Example: `window.loadAdditionalLanes("veritas-test-2019-07-02", "SPP_test_GJ_F3_SLICE_640_740", 32, "lanes.fb")`
+  * Note: The additional lanes will be loaded using the schema of the original lanes
+  * The additional lanes will be in the "Additional Lanes" layer and have a blue color
+
 # Chrome DevTools Local Override
 Chrome DevTools allow you to make changes to sources, stash them locally, and then run them instead of the version sourced from the server.  This is a convenient way to make a minor tweak to code locally without running your own server.
 
